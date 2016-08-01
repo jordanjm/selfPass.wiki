@@ -1,0 +1,10 @@
+- Install Script to setup the database
+- Password Generator X
+- Database to store passwords in
+- Back end server with shell interface
+- API
+- Web App
+- Mobile Apps (Maybe web app repackaged)
+- Browser Extensions
+- Strong Encryption options
+- No decryption on the server
